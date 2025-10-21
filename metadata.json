@@ -1,0 +1,7 @@
+{
+  "name": "Aura: AI Assistant",
+  "description": "A web-based simulation of a futuristic AI assistant named Aura. It supports voice and text commands to interact with a powerful AI model, featuring a distinctive circular, glowing interface.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
